@@ -1,14 +1,8 @@
-<div align="center">
-
 # Hey, I'm Jiko! 👋
-
-**Software Engineer** · Philippines 🇵🇭
 
 I love to learn, solve problems, and build things — usually with AI in the loop.
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaiah-jericho-diga-568721264/)
-
-</div>
+Know more about my career here: [![LinkedIn](https://img.shields.io/badge/linkedin-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaiah-jericho-diga-568721264/)
 
 ## 👋 About me
 
@@ -22,9 +16,3 @@ I love to build.
 A Spotify-Wrapped-style year in review for your OpenCode history. Every model you ran, as a self-playing story with a share card at the end.
 
 `Node.js` · `WebAudio` · `OpenCode skill`
-
----
-
-<div align="center">
-  <sub>Thanks for stopping by! ✨</sub>
-</div>
